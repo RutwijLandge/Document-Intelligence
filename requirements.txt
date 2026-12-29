@@ -1,0 +1,34 @@
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Frontend
+streamlit
+
+# Environment and configuration
+python-dotenv
+pydantic
+pydantic-settings
+
+# LLM and orchestration
+langchain
+langchain-core
+langchain-groq
+langchain-text-splitters
+langgraph
+
+# PDF processing
+pymupdf
+pdfplumber
+
+# Data processing
+pandas
+numpy
+
+# Database
+sqlalchemy
+
+# Testing
+pytest
+httpx
